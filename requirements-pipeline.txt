@@ -1,0 +1,7 @@
+# Only needed on YOUR machine / Colab to build the dataset. Not needed by the deployed app.
+pandas>=2.0
+numpy>=1.24
+pyarrow>=14
+requests>=2.31
+yfinance>=0.2.65
+tqdm>=4.66

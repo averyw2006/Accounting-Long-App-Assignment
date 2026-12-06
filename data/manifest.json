@@ -1,0 +1,134 @@
+{
+  "universe": {
+    "rows_listed": 7585,
+    "companies": 6010,
+    "pitch_excluded": [
+      "LOW",
+      "PLUG"
+    ],
+    "pitch_ciks_removed": 2,
+    "built_utc": "2026-12-05T18:47:46+00:00"
+  },
+  "fundamentals": {
+    "companies_with_meta": 6010,
+    "companies_with_facts": 4211,
+    "fact_rows": 1517808,
+    "built_utc": "2026-12-05T19:14:46+00:00"
+  },
+  "prices": {
+    "tickers": 4212,
+    "rows": 601418,
+    "requested": 4212,
+    "note": "Yahoo has no delisted tickers: survivorship bias.",
+    "built_utc": "2026-12-05T23:26:38+00:00"
+  },
+  "benchmarks": {
+    "sp500tr_months": 211,
+    "ff_months": 1203,
+    "ff_last": "2026-09-30",
+    "ff48_ranges": 598,
+    "ff12_ranges": 49,
+    "built_utc": "2026-12-05T19:25:46+00:00"
+  },
+  "extra_facts": {
+    "companies_with_weighted_avg_shares": 3867,
+    "alias_filings": 1713,
+    "aliases": [
+      "34088->2115436",
+      "1288776->1652044",
+      "1001039->1744489",
+      "1441634->1730168",
+      "64670->1613103",
+      "884905->1707925",
+      "31277->1551182"
+    ],
+    "built_utc": "2026-12-05T23:26:30+00:00"
+  },
+  "panel": {
+    "rows": 40706,
+    "formations": "2012-2026",
+    "first_results": [
+      {
+        "config": "A raw composite",
+        "D1_cagr": 0.1808,
+        "D10_cagr": 0.1234,
+        "gap_cagr": -0.0573,
+        "D10_sharpe": 0.629,
+        "D10_sortino": 0.9789,
+        "D10_alpha": -0.0234,
+        "alpha_t": -0.7661,
+        "D10_beta": 1.093,
+        "D10_r2": 0.659,
+        "D10_maxdd": -0.378,
+        "firms_first": 545,
+        "firms_last": 1210,
+        "months": 168
+      },
+      {
+        "config": "B normalized (5y)",
+        "D1_cagr": 0.1956,
+        "D10_cagr": 0.1314,
+        "gap_cagr": -0.0642,
+        "D10_sharpe": 0.7158,
+        "D10_sortino": 1.1884,
+        "D10_alpha": -0.0046,
+        "alpha_t": -0.1632,
+        "D10_beta": 0.9753,
+        "D10_r2": 0.6412,
+        "D10_maxdd": -0.2274,
+        "firms_first": 517,
+        "firms_last": 1243,
+        "months": 168
+      },
+      {
+        "config": "C industry-adjusted",
+        "D1_cagr": 0.2261,
+        "D10_cagr": 0.1304,
+        "gap_cagr": -0.0957,
+        "D10_sharpe": 0.8381,
+        "D10_sortino": 1.4171,
+        "D10_alpha": 0.016,
+        "alpha_t": 0.661,
+        "D10_beta": 0.7736,
+        "D10_r2": 0.6075,
+        "D10_maxdd": -0.1768,
+        "firms_first": 506,
+        "firms_last": 1201,
+        "months": 168
+      },
+      {
+        "config": "D normalized + industry-adj",
+        "D1_cagr": 0.1899,
+        "D10_cagr": 0.133,
+        "gap_cagr": -0.0569,
+        "D10_sharpe": 0.8527,
+        "D10_sortino": 1.4273,
+        "D10_alpha": 0.0182,
+        "alpha_t": 0.7491,
+        "D10_beta": 0.7745,
+        "D10_r2": 0.6059,
+        "D10_maxdd": -0.1712,
+        "firms_first": 488,
+        "firms_last": 1234,
+        "months": 168
+      }
+    ],
+    "built_utc": "2026-12-05T23:30:17+00:00"
+  },
+  "insiders": {
+    "trades": 1335893,
+    "first": "2009-01-02",
+    "last": "2026-03-31",
+    "built_utc": "2026-12-05T23:27:58+00:00"
+  },
+  "activists": {
+    "filings": 46145,
+    "companies": 3886,
+    "built_utc": "2026-12-05T23:29:23+00:00"
+  },
+  "short_interest": {
+    "tickers": 22538,
+    "settlement": "2026-11-13",
+    "built_utc": "2026-12-05T23:29:26+00:00"
+  }
+}
